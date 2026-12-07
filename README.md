@@ -78,6 +78,7 @@ Q(next) = T ⊕ Q   (T Flip-Flop)
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 **## Output**
+<img width="1920" height="1012" alt="ex5" src="https://github.com/user-attachments/assets/b4d21ac7-85b0-4c08-92d6-5c38aa4c016d" />
 
 
 ## Viva-Voce Questions
